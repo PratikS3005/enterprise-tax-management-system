@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.sqlite3
+!data/tax_clients.db
+exports/*.pdf
+.pytest_cache/
+.DS_Store
